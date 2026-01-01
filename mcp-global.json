@@ -1,0 +1,24 @@
+{
+  "globalTools": {
+    "context-manager": {
+      "description": "Universal context preservation for any project",
+      "command": "node",
+      "args": ["~/.claude/global-tools/context-manager/index.js"]
+    },
+    "code-fixer": {
+      "description": "Systematic code analysis and fixing",
+      "command": "node",
+      "args": ["~/.claude/global-tools/code-fixer/index.js"]
+    },
+    "claude-agents": {
+      "description": "Hierarchical AI development team for complete project development",
+      "command": "node",
+      "args": ["~/.claude/global-tools/claude-agents/index.js"]
+    },
+    "project-scaffolder": {
+      "description": "Create new projects with Claude integration",
+      "command": "node",
+      "args": ["~/.claude/global-tools/project-scaffolder/index.js"]
+    }
+  }
+}
